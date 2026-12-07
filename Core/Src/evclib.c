@@ -82,6 +82,15 @@ void DBG(const char* type, const char* tag, char *c, ...)
 				case 'd':
 					sprintf(str, "%d", va_arg(lst, int));
 					break;
+				// Convert next argument to long int
+				case 'l':
+					c++;
+					if(*c != 'd'){
+						c--;
+						break;
+					}
+					sprintf(str, "%ld", va_arg(lst, long));
+				break;
 				// Convert next argument to a hexadecimal string, and add the "0x" prefix
 				case 'x':
 					HAL_UART_Transmit(huart, (uint8_t*)DBG_HEX_PREFIX, 2, 10);
@@ -91,6 +100,7 @@ void DBG(const char* type, const char* tag, char *c, ...)
 				case 's':
 					s = va_arg(lst, uint8_t*);
 					break;
+
 			}
 
 			// Print formated string

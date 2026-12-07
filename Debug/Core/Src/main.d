@@ -38,7 +38,7 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_hal_uart.h \
  ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_hal_uart_ex.h \
  ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_system.h \
- ../Core/Inc/rtc.h ../Core/Inc/main.h ../Core/Inc/spi.h \
+ ../Core/Inc/dma.h ../Core/Inc/main.h ../Core/Inc/rtc.h ../Core/Inc/spi.h \
  ../Core/Inc/subghz.h ../Core/Inc/usart.h ../Core/Inc/gpio.h \
  ../Core/Inc/evclib.h ../Core/Inc/usart.h ../Core/Inc/gps.h \
  ../Core/Inc/lora.h ../Drivers/Radio/radio_driver.h \
@@ -48,7 +48,7 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Drivers/CMSIS/Include/cmsis_compiler.h \
  ../Drivers/Radio/radio_board_if.h ../Drivers/Radio/../BSP/scout_radio.h \
  ../Drivers/Radio/../BSP/scout_conf.h ../Core/Inc/mcp2515.h \
- ../Drivers/BSP/scout_conf.h
+ ../Drivers/BSP/scout_conf.h ../Core/Inc/GNSS.h
 ../Core/Inc/main.h:
 ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_hal.h:
 ../Core/Inc/stm32wlxx_hal_conf.h:
@@ -89,8 +89,9 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_hal_uart.h:
 ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_hal_uart_ex.h:
 ../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_system.h:
-../Core/Inc/rtc.h:
+../Core/Inc/dma.h:
 ../Core/Inc/main.h:
+../Core/Inc/rtc.h:
 ../Core/Inc/spi.h:
 ../Core/Inc/subghz.h:
 ../Core/Inc/usart.h:
@@ -109,3 +110,4 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Drivers/Radio/../BSP/scout_conf.h:
 ../Core/Inc/mcp2515.h:
 ../Drivers/BSP/scout_conf.h:
+../Core/Inc/GNSS.h:

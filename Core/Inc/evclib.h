@@ -22,7 +22,7 @@
 #define DBG_W "[WARNING]"
 #define DBG_E "[ERROR]"
 #define DBG_DBG "[DBG]"
-#define DBG_MAIN "[MAIN]"
+#define DBG_MAIN "[SCOUT]"
 #define DBG_HEX_PREFIX "0x"
 #define DBG_NEWLN "\n"
 
