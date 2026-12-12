@@ -1,0 +1,5 @@
+../Core/Src/gps.c:21:6:gps_init	4
+../Core/Src/gps.c:72:6:gps_get_version	1
+../Core/Src/gps.c:89:6:gps_poll_pvt	1
+../Core/Src/gps.c:124:6:ubx_send_message	1
+../Core/Src/gps.c:142:6:ubx_receive_message	1

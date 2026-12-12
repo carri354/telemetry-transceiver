@@ -25,6 +25,9 @@
 #define DBG_MAIN "[SCOUT]"
 #define DBG_HEX_PREFIX "0x"
 #define DBG_NEWLN "\n"
+#define DBG_CAN "[CAN]"
+#define DBG_LORA "[LORA]"
+#define DBG_GPS "[GPS]"
 
 
 /* Prototypes */

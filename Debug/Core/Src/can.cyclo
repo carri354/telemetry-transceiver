@@ -1,0 +1,10 @@
+../Core/Src/can.c:21:14:CAN_Init	8
+../Core/Src/can.c:49:14:CAN_ReadStatus	3
+../Core/Src/can.c:65:14:CAN_ReadRegister	3
+../Core/Src/can.c:81:14:CAN_WriteRegister	2
+../Core/Src/can.c:92:14:CAN_BitModify	2
+../Core/Src/can.c:103:14:CAN_Reset	2
+../Core/Src/can.c:114:14:CAN_InitBitTiming	4
+../Core/Src/can.c:131:14:CAN_ChangeModes	9
+../Core/Src/can.c:170:21:CAN_ReadSingleRxBuffer	3
+../Core/Src/can.c:186:14:CAN_ReadRxBuffer	9

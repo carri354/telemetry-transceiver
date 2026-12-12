@@ -48,12 +48,12 @@ void lora_init(RadioLoRaSpreadingFactors_t SpreadingFactor, RadioLoRaBandwidths_
 void lora_isr( RadioIrqMasks_t irq){
 	if(IRQ_TX_DONE & irq){
 		lora_tx_state = TX_READY;
-		DBG(DBG_MAIN, DBG_I, "TX Done");
+		DBG(DBG_MAIN, DBG_LORA, "TX Done");
 	}
 
 	if(IRQ_RX_DONE & irq){
 		lora_rx_state = RX_READY;
-		DBG(DBG_MAIN, DBG_I, "RX Done");
+		DBG(DBG_MAIN, DBG_LORA, "RX Done");
 	}
 
 	if(IRQ_RX_TX_TIMEOUT & irq){

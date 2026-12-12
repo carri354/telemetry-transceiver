@@ -1,6 +1,6 @@
 
-#ifndef MCP_H
-#define MCP_H
+#ifndef CAN_H
+#define CAN_H
 
 #include "main.h"
 #include <stdint.h>
@@ -16,14 +16,14 @@
 #define CANSTAT_OPMOD_MASK 0xE0 // used to mask for current op mode from CANSTAT
 
 /* SPI Instruction Sets */
-#define MCP_INST_RESET          0xC0
-#define MCP_INST_READ           0x03
-#define MCP_INST_WRITE          0x02
-#define MCP_INST_READ_STATUS    0xA0
-#define MCP_INST_RX_STATUS      0xB0
-#define MCP_INST_BIT_MODIFY     0x05
-#define MCP_INST_READ_RX0_BUFFER 0x90
-#define MCP_INST_READ_RX1_BUFFER 0x94
+#define CAN_INST_RESET          0xC0
+#define CAN_INST_READ           0x03
+#define CAN_INST_WRITE          0x02
+#define CAN_INST_READ_STATUS    0xA0
+#define CAN_INST_RX_STATUS      0xB0
+#define CAN_INST_BIT_MODIFY     0x05
+#define CAN_INST_READ_RX0_BUFFER 0x90
+#define CAN_INST_READ_RX1_BUFFER 0x94
 
 #define CANINTF_RX0IF 0x01
 #define CANINTF_RX1IF 0x02
@@ -64,31 +64,31 @@
 #define MASK_REQOP_LISTEN 0x60
 
 typedef enum {
-    MODE_MCP_NORMAL,
-    MODE_MCP_SLEEP,
-    MODE_MCP_LOOPBACK,
-    MODE_MCP_LISTEN,
-    MODE_MCP_CONFIG
-} MCP_Modes_t;
+    MODE_CAN_NORMAL,
+    MODE_CAN_SLEEP,
+    MODE_CAN_LOOPBACK,
+    MODE_CAN_LISTEN,
+    MODE_CAN_CONFIG
+} CAN_Modes_t;
 
 typedef enum {
-    MCP_OK,
-    MCP_SPI_ERROR,
-    MCP_TIMEOUT,
-    MCP_INVALID_MODE,
-    MCP_INVALID_ARG,
-    MCP_CONFIG_ERROR,
-    MCP_NO_MESSAGE
-} MCP_Status_t;
+    CAN_OK,
+    CAN_SPI_ERROR,
+    CAN_TIMEOUT,
+    CAN_INVALID_MODE,
+    CAN_INVALID_ARG,
+    CAN_CONFIG_ERROR,
+    CAN_NO_MESSAGE
+} CAN_Status_t;
 
-MCP_Status_t MCP_ReadStatus(uint8_t * result);
-MCP_Status_t MCP_ReadRegister(uint8_t address, uint8_t * result);
-MCP_Status_t MCP_WriteRegister(uint8_t address, uint8_t data);
-MCP_Status_t MCP_BitModify(uint8_t address, uint8_t data, uint8_t mask);
-MCP_Status_t MCP_Reset(void);
-MCP_Status_t MCP_InitBitTiming(void);
-MCP_Status_t MCP_ChangeModes(MCP_Modes_t mode);
-MCP_Status_t MCP_Init(void);
-MCP_Status_t MCP_ReadRxBuffer(uint8_t * rxb0, uint8_t * rxb1, uint8_t * msgCount);
+CAN_Status_t CAN_ReadStatus(uint8_t * result);
+CAN_Status_t CAN_ReadRegister(uint8_t address, uint8_t * result);
+CAN_Status_t CAN_WriteRegister(uint8_t address, uint8_t data);
+CAN_Status_t CAN_BitModify(uint8_t address, uint8_t data, uint8_t mask);
+CAN_Status_t CAN_Reset(void);
+CAN_Status_t CAN_InitBitTiming(void);
+CAN_Status_t CAN_ChangeModes(CAN_Modes_t mode);
+CAN_Status_t CAN_Init(void);
+CAN_Status_t CAN_ReadRxBuffer(uint8_t * rxb0, uint8_t * rxb1, uint8_t * msgCount);
 
-#endif /* MCP_H */
+#endif /* CAN_H */
